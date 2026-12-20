@@ -1,0 +1,695 @@
+[
+  {
+    "number": 1,
+    "name": "Albany Park",
+    "region": "North Side",
+    "description": "Albany Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=1",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=albany-park+Chicago+neighborhood"
+  },
+  {
+    "number": 2,
+    "name": "Archer Heights",
+    "region": "South Side",
+    "description": "Archer Heights is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=2",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=archer-heights+Chicago+neighborhood"
+  },
+  {
+    "number": 3,
+    "name": "Armour Square",
+    "region": "Central",
+    "description": "Armour Square is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=3",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=armour-square+Chicago+neighborhood"
+  },
+  {
+    "number": 4,
+    "name": "Ashburn",
+    "region": "South Side",
+    "description": "Ashburn is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=4",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=ashburn+Chicago+neighborhood"
+  },
+  {
+    "number": 5,
+    "name": "Auburn Gresham",
+    "region": "South Side",
+    "description": "Auburn Gresham is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=5",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=auburn-gresham+Chicago+neighborhood"
+  },
+  {
+    "number": 6,
+    "name": "Austin",
+    "region": "West Side",
+    "description": "Austin is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=6",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=austin+Chicago+neighborhood"
+  },
+  {
+    "number": 7,
+    "name": "Avalon Park",
+    "region": "South Side",
+    "description": "Avalon Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=7",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=avalon-park+Chicago+neighborhood"
+  },
+  {
+    "number": 8,
+    "name": "Avondale",
+    "region": "North Side",
+    "description": "Avondale is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=8",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=avondale+Chicago+neighborhood"
+  },
+  {
+    "number": 9,
+    "name": "Belmont Cragin",
+    "region": "North Side",
+    "description": "Belmont Cragin is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=9",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=belmont-cragin+Chicago+neighborhood"
+  },
+  {
+    "number": 10,
+    "name": "Beverly",
+    "region": "South Side",
+    "description": "Beverly is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=10",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=beverly+Chicago+neighborhood"
+  },
+  {
+    "number": 11,
+    "name": "Bridgeport",
+    "region": "Central",
+    "description": "Bridgeport is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=11",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=bridgeport+Chicago+neighborhood"
+  },
+  {
+    "number": 12,
+    "name": "Brighton Park",
+    "region": "South Side",
+    "description": "Brighton Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=12",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=brighton-park+Chicago+neighborhood"
+  },
+  {
+    "number": 13,
+    "name": "Burnside",
+    "region": "South Side",
+    "description": "Burnside is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=13",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=burnside+Chicago+neighborhood"
+  },
+  {
+    "number": 14,
+    "name": "Calumet Heights",
+    "region": "South Side",
+    "description": "Calumet Heights is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=14",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=calumet-heights+Chicago+neighborhood"
+  },
+  {
+    "number": 15,
+    "name": "Chatham",
+    "region": "South Side",
+    "description": "Chatham is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=15",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=chatham+Chicago+neighborhood"
+  },
+  {
+    "number": 16,
+    "name": "Chicago Lawn",
+    "region": "South Side",
+    "description": "Chicago Lawn is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=16",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=chicago-lawn+Chicago+neighborhood"
+  },
+  {
+    "number": 17,
+    "name": "Near North Side",
+    "region": "Central",
+    "description": "Near North Side is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=17",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=near-north-side+Chicago+neighborhood"
+  },
+  {
+    "number": 18,
+    "name": "East Garfield Park",
+    "region": "West Side",
+    "description": "East Garfield Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=18",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=east-garfield-park+Chicago+neighborhood"
+  },
+  {
+    "number": 19,
+    "name": "Edison Park",
+    "region": "North Side",
+    "description": "Edison Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=19",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=edison-park+Chicago+neighborhood"
+  },
+  {
+    "number": 20,
+    "name": "Edgewater",
+    "region": "North Side",
+    "description": "Edgewater is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=20",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=edgewater+Chicago+neighborhood"
+  },
+  {
+    "number": 21,
+    "name": "Forest Glen",
+    "region": "North Side",
+    "description": "Forest Glen is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=21",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=forest-glen+Chicago+neighborhood"
+  },
+  {
+    "number": 22,
+    "name": "Fuller Park",
+    "region": "South Side",
+    "description": "Fuller Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=22",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=fuller-park+Chicago+neighborhood"
+  },
+  {
+    "number": 23,
+    "name": "Gage Park",
+    "region": "South Side",
+    "description": "Gage Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=23",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=gage-park+Chicago+neighborhood"
+  },
+  {
+    "number": 24,
+    "name": "Garfield Ridge",
+    "region": "South Side",
+    "description": "Garfield Ridge is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=24",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=garfield-ridge+Chicago+neighborhood"
+  },
+  {
+    "number": 25,
+    "name": "Grand Boulevard",
+    "region": "Central",
+    "description": "Grand Boulevard is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=25",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=grand-boulevard+Chicago+neighborhood"
+  },
+  {
+    "number": 26,
+    "name": "Greater Grand Crossing",
+    "region": "South Side",
+    "description": "Greater Grand Crossing is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=26",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=greater-grand-crossing+Chicago+neighborhood"
+  },
+  {
+    "number": 27,
+    "name": "Hegewisch",
+    "region": "Far Southeast",
+    "description": "Hegewisch is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=27",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=hegewisch+Chicago+neighborhood"
+  },
+  {
+    "number": 28,
+    "name": "Hermosa",
+    "region": "North Side",
+    "description": "Hermosa is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=28",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=hermosa+Chicago+neighborhood"
+  },
+  {
+    "number": 29,
+    "name": "Humboldt Park",
+    "region": "West Side",
+    "description": "Humboldt Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=29",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=humboldt-park+Chicago+neighborhood"
+  },
+  {
+    "number": 30,
+    "name": "Hyde Park",
+    "region": "Central",
+    "description": "Hyde Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=30",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=hyde-park+Chicago+neighborhood"
+  },
+  {
+    "number": 31,
+    "name": "Irving Park",
+    "region": "North Side",
+    "description": "Irving Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=31",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=irving-park+Chicago+neighborhood"
+  },
+  {
+    "number": 32,
+    "name": "Jefferson Park",
+    "region": "North Side",
+    "description": "Jefferson Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=32",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=jefferson-park+Chicago+neighborhood"
+  },
+  {
+    "number": 33,
+    "name": "Kenwood",
+    "region": "Central",
+    "description": "Kenwood is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=33",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=kenwood+Chicago+neighborhood"
+  },
+  {
+    "number": 34,
+    "name": "Lake View",
+    "region": "North Side",
+    "description": "Lake View is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=34",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=lake-view+Chicago+neighborhood"
+  },
+  {
+    "number": 35,
+    "name": "Lincoln Park",
+    "region": "North Side",
+    "description": "Lincoln Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=35",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=lincoln-park+Chicago+neighborhood"
+  },
+  {
+    "number": 36,
+    "name": "Lincoln Square",
+    "region": "North Side",
+    "description": "Lincoln Square is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=36",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=lincoln-square+Chicago+neighborhood"
+  },
+  {
+    "number": 37,
+    "name": "Logan Square",
+    "region": "North Side",
+    "description": "Logan Square is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=37",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=logan-square+Chicago+neighborhood"
+  },
+  {
+    "number": 38,
+    "name": "Lower West Side",
+    "region": "West Side",
+    "description": "Lower West Side is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=38",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=lower-west-side+Chicago+neighborhood"
+  },
+  {
+    "number": 39,
+    "name": "McKinley Park",
+    "region": "South Side",
+    "description": "McKinley Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=39",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=mckinley-park+Chicago+neighborhood"
+  },
+  {
+    "number": 40,
+    "name": "Montclare",
+    "region": "West Side",
+    "description": "Montclare is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=40",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=montclare+Chicago+neighborhood"
+  },
+  {
+    "number": 41,
+    "name": "Morgan Park",
+    "region": "South Side",
+    "description": "Morgan Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=41",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=morgan-park+Chicago+neighborhood"
+  },
+  {
+    "number": 42,
+    "name": "Mount Greenwood",
+    "region": "South Side",
+    "description": "Mount Greenwood is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=42",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=mount-greenwood+Chicago+neighborhood"
+  },
+  {
+    "number": 43,
+    "name": "Near South Side",
+    "region": "Central",
+    "description": "Near South Side is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=43",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=near-south-side+Chicago+neighborhood"
+  },
+  {
+    "number": 44,
+    "name": "Near West Side",
+    "region": "Central",
+    "description": "Near West Side is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=44",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=near-west-side+Chicago+neighborhood"
+  },
+  {
+    "number": 45,
+    "name": "New City",
+    "region": "South Side",
+    "description": "New City is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=45",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=new-city+Chicago+neighborhood"
+  },
+  {
+    "number": 46,
+    "name": "North Center",
+    "region": "North Side",
+    "description": "North Center is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=46",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=north-center+Chicago+neighborhood"
+  },
+  {
+    "number": 47,
+    "name": "North Lawndale",
+    "region": "West Side",
+    "description": "North Lawndale is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=47",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=north-lawndale+Chicago+neighborhood"
+  },
+  {
+    "number": 48,
+    "name": "North Park",
+    "region": "North Side",
+    "description": "North Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=48",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=north-park+Chicago+neighborhood"
+  },
+  {
+    "number": 49,
+    "name": "Norwood Park",
+    "region": "North Side",
+    "description": "Norwood Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=49",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=norwood-park+Chicago+neighborhood"
+  },
+  {
+    "number": 50,
+    "name": "Oakland",
+    "region": "Central",
+    "description": "Oakland is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=50",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=oakland+Chicago+neighborhood"
+  },
+  {
+    "number": 51,
+    "name": "O'Hare",
+    "region": "North Side",
+    "description": "O'Hare is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=51",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=o'hare+Chicago+neighborhood"
+  },
+  {
+    "number": 52,
+    "name": "Portage Park",
+    "region": "North Side",
+    "description": "Portage Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=52",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=portage-park+Chicago+neighborhood"
+  },
+  {
+    "number": 53,
+    "name": "Pullman",
+    "region": "Far Southeast",
+    "description": "Pullman is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=53",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=pullman+Chicago+neighborhood"
+  },
+  {
+    "number": 54,
+    "name": "Riverdale",
+    "region": "Far Southeast",
+    "description": "Riverdale is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=54",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=riverdale+Chicago+neighborhood"
+  },
+  {
+    "number": 55,
+    "name": "Rogers Park",
+    "region": "North Side",
+    "description": "Rogers Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=55",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=rogers-park+Chicago+neighborhood"
+  },
+  {
+    "number": 56,
+    "name": "Roseland",
+    "region": "South Side",
+    "description": "Roseland is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=56",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=roseland+Chicago+neighborhood"
+  },
+  {
+    "number": 57,
+    "name": "South Chicago",
+    "region": "South Side",
+    "description": "South Chicago is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=57",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=south-chicago+Chicago+neighborhood"
+  },
+  {
+    "number": 58,
+    "name": "South Deering",
+    "region": "Far Southeast",
+    "description": "South Deering is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=58",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=south-deering+Chicago+neighborhood"
+  },
+  {
+    "number": 59,
+    "name": "South Lawndale",
+    "region": "West Side",
+    "description": "South Lawndale is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=59",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=south-lawndale+Chicago+neighborhood"
+  },
+  {
+    "number": 60,
+    "name": "South Shore",
+    "region": "South Side",
+    "description": "South Shore is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=60",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=south-shore+Chicago+neighborhood"
+  },
+  {
+    "number": 61,
+    "name": "Uptown",
+    "region": "North Side",
+    "description": "Uptown is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=61",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=uptown+Chicago+neighborhood"
+  },
+  {
+    "number": 62,
+    "name": "Washington Heights",
+    "region": "South Side",
+    "description": "Washington Heights is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=62",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=washington-heights+Chicago+neighborhood"
+  },
+  {
+    "number": 63,
+    "name": "Washington Park",
+    "region": "Central",
+    "description": "Washington Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=63",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=washington-park+Chicago+neighborhood"
+  },
+  {
+    "number": 64,
+    "name": "West Elsdon",
+    "region": "South Side",
+    "description": "West Elsdon is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=64",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-elsdon+Chicago+neighborhood"
+  },
+  {
+    "number": 65,
+    "name": "West Englewood",
+    "region": "South Side",
+    "description": "West Englewood is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=65",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-englewood+Chicago+neighborhood"
+  },
+  {
+    "number": 66,
+    "name": "West Garfield Park",
+    "region": "West Side",
+    "description": "West Garfield Park is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=66",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-garfield-park+Chicago+neighborhood"
+  },
+  {
+    "number": 67,
+    "name": "West Lawn",
+    "region": "South Side",
+    "description": "West Lawn is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=67",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-lawn+Chicago+neighborhood"
+  },
+  {
+    "number": 68,
+    "name": "West Pullman",
+    "region": "South Side",
+    "description": "West Pullman is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=68",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-pullman+Chicago+neighborhood"
+  },
+  {
+    "number": 69,
+    "name": "West Ridge",
+    "region": "North Side",
+    "description": "West Ridge is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=69",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-ridge+Chicago+neighborhood"
+  },
+  {
+    "number": 70,
+    "name": "West Town",
+    "region": "West Side",
+    "description": "West Town is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=70",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=west-town+Chicago+neighborhood"
+  },
+  {
+    "number": 71,
+    "name": "Woodlawn",
+    "region": "South Side",
+    "description": "Woodlawn is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=71",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=woodlawn+Chicago+neighborhood"
+  },
+  {
+    "number": 72,
+    "name": "Douglas",
+    "region": "Central",
+    "description": "Douglas is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=72",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=douglas+Chicago+neighborhood"
+  },
+  {
+    "number": 73,
+    "name": "East Side",
+    "region": "Far Southeast",
+    "description": "East Side is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=73",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=east-side+Chicago+neighborhood"
+  },
+  {
+    "number": 74,
+    "name": "Clearing",
+    "region": "South Side",
+    "description": "Clearing is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=74",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=clearing+Chicago+neighborhood"
+  },
+  {
+    "number": 75,
+    "name": "Dunning",
+    "region": "North Side",
+    "description": "Dunning is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=75",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=dunning+Chicago+neighborhood"
+  },
+  {
+    "number": 76,
+    "name": "Loop",
+    "region": "Central",
+    "description": "Loop is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=76",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=loop+Chicago+neighborhood"
+  },
+  {
+    "number": 77,
+    "name": "Englewood",
+    "region": "South Side",
+    "description": "Englewood is one of Chicago's 77 officially defined community areas, with its own history, local landmarks, and neighborhood character.",
+    "image": "https://loremflickr.com/800/450/chicago,neighborhood,architecture?lock=77",
+    "credit": "Neighborhood photo",
+    "source": "https://www.google.com/search?q=englewood+Chicago+neighborhood"
+  }
+]

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore all 77 Chicago community areas with Tony, the Cultural Ambassador of Chicago."
+    />
+    <title>77 Chicago Neighborhoods | Cultural Ambassador Tony Cz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Cultural Ambassador Tony Cz home">
+        <span class="brand-mark">TC</span>
+        <span>
+          <strong>Cultural Ambassador</strong>
+          <small>Tony Cz</small>
+        </span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a class="nav-link active" href="#neighborhoods">Neighborhoods</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">The city of neighborhoods</p>
+          <h1>Discover all 77<br /><em>Chicago community areas</em></h1>
+          <p class="hero-lede">
+            One city, hundreds of stories. Explore Chicago through the people,
+            landmarks, cultures, and traditions that make each community distinct.
+          </p>
+        </div>
+        <div class="hero-stat" aria-label="77 community areas">
+          <strong>77</strong>
+          <span>community<br />areas</span>
+        </div>
+      </section>
+
+      <section class="explorer" id="neighborhoods">
+        <div class="explorer-heading">
+          <div>
+            <p class="eyebrow">Explore Chicago</p>
+            <h2>Neighborhood guide</h2>
+          </div>
+          <label class="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input
+              id="neighborhood-search"
+              type="search"
+              placeholder="Search neighborhoods"
+              autocomplete="off"
+            />
+          </label>
+        </div>
+        <div class="filters" id="filters" aria-label="Filter neighborhood cards"></div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="card-grid" id="card-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Chicago has 77 community areas, but the city has far more stories.</p>
+      <p>Curated by Cultural Ambassador Tony Cz</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
