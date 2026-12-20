@@ -81,17 +81,95 @@ NEIGHBORHOODS = [
     ("Englewood", "South Side"),
 ]
 
+DESCRIPTIONS = {
+    "Albany Park": "A remarkably diverse North Side community where global restaurants, independent shops, and the North Branch of the Chicago River meet.",
+    "Archer Heights": "A close-knit Southwest Side community shaped by Midway Airport, longtime families, and a strong Mexican-American presence.",
+    "Armour Square": "Home to Chinatown and the historic ballpark now known as Rate Field, with deep Chinese-American and working-class roots.",
+    "Ashburn": "A residential Southwest Side community known for its postwar bungalows, wide streets, and the McVickers family of parks.",
+    "Auburn Gresham": "A storied South Side neighborhood with celebrated architecture, active block organizations, and a strong Black cultural tradition.",
+    "Austin": "Chicago's largest community area by population, with beautiful historic housing and a proud legacy of arts, activism, and resilience.",
+    "Avalon Park": "A welcoming Far South Side community with distinctive mid-century homes, mature trees, and strong neighborhood institutions.",
+    "Avondale": "A lively Northwest Side neighborhood blending longtime Polish heritage with a growing dining, brewing, arts, and music scene.",
+    "Belmont Cragin": "A family-oriented Northwest Side community recognized for its Latino-owned businesses and the lively commercial corridors around Belmont Avenue.",
+    "Beverly": "A leafy Southwest Side community known for rolling terrain, historic homes, the 19th-century Beverly Arts Center, and strong civic pride.",
+    "Bridgeport": "Chicago's historic working-class heart, birthplace of several mayors and home to galleries, public art, and Chinatown-adjacent dining.",
+    "Brighton Park": "A hardworking Southwest Side community where schools, small businesses, and generations of immigrant families shape daily life.",
+    "Burnside": "A small Far South Side community with a long industrial history and quiet residential blocks near the Calumet region.",
+    "Calumet Heights": "A peaceful South Side community between the lakefront and major parkland, known for its strong local identity and suburban-like streets.",
+    "Chatham": "A landmark Black cultural and commercial center with historic homes, neighborhood institutions, and a proud legacy of leadership.",
+    "Chicago Lawn": "A Southwest Side community with a rich mix of cultures, the landmark Marquette Park, and strong ties to nearby Midway.",
+    "Near North Side": "A dramatically varied Central community containing the Magnificent Mile, Old Town, Cabrini-Green history, and dense lakefront neighborhoods.",
+    "East Garfield Park": "An historic West Side community shaped by the Garfield Park Conservatory, bold architecture, and renewed community investment.",
+    "Edison Park": "A small, village-like Northwest Side community known for commuter rail, local taverns, and its close-knit residential character.",
+    "Edgewater": "A diverse lakefront community celebrated by the Broadway corridor, historic apartment buildings, beaches, and Andersonville-adjacent culture.",
+    "Forest Glen": "A quiet Northwest Side enclave of wooded streets, historic homes, the North Branch, and natural areas around Sauganash.",
+    "Fuller Park": "A compact South Side community with historic ties to rail and industry and a strong tradition of neighborhood organizing.",
+    "Gage Park": "A vibrant Southwest Side community built around Gage Park, family homes, and a deep Mexican-American cultural presence.",
+    "Garfield Ridge": "A spacious Southwest Side community with residential blocks, forest preserves, Midway connections, and the historic District 23.",
+    "Grand Boulevard": "A culturally significant South Side community that includes Bronzeville's historic Black Metropolis, landmarks, and cultural institutions.",
+    "Greater Grand Crossing": "A South Side community with a rich African-American heritage, restored homes, and a growing portfolio of local arts and community projects.",
+    "Hegewisch": "Chicago's southeasternmost community, with a small-town feel, heavy-industry history, forest preserves, and views across the Calumet.",
+    "Hermosa": "A close-knit Northwest Side community known for colorful homes, the Puerto Rican cultural legacy of nearby Humboldt Park, and local parks.",
+    "Humboldt Park": "A culturally rooted West Side community famed for the Puerto Rican flag, the 606-adjacent boulevard system, lagoons, and vibrant festivals.",
+    "Hyde Park": "A globally connected Central neighborhood anchored by the University of Chicago, historic museums, bookstores, and lakefront parks.",
+    "Irving Park": "A historic North Side community of bungalows and craftsman homes, shaded boulevards, and lively commercial streets.",
+    "Jefferson Park": "A Northwest Side neighborhood with a pioneering railroad past, strong veteran tradition, and the Northern Ohio and Milwaukee Avenue hubs.",
+    "Kenwood": "An elegant Central lakefront community where grand homes, academic history, and tree-lined streets meet the Museum of Science and Industry.",
+    "Lake View": "A dynamic North Side community encompassing Wrigleyville, Boystown, Belmont Harbor, and a lively mix of theaters, restaurants, and beaches.",
+    "Lincoln Park": "An upscale North Side neighborhood with the city's largest park, a celebrated zoo, DePaul University, historic rowhouses, and lakefront trails.",
+    "Lincoln Square": "A warm North Side community with German heritage, the Davis Theater, public art, and a lively pedestrian-friendly main street.",
+    "Logan Square": "An energetic Northwest Side hub of historic boulevards, century-old greystones, mural-lined streets, festivals, and independent culture.",
+    "Lower West Side": "Known as Pilsen and Little Village, this West Side community is celebrated for Mexican-American art, murals, markets, and architecture.",
+    "McKinley Park": "A small Southwest Side community built along the river and named for its distinctive park, with a mix of industrial history and family life.",
+    "Montclare": "A quiet West Side community of modest homes and mature streets, located near Forest Glen and easily connected by the Metra.",
+    "Morgan Park": "A South Side neighborhood of historic homes and forest-like streets, known for Beverly-adjacent heritage and strong community institutions.",
+    "Mount Greenwood": "A leafy Southwest Side community celebrated for large yards, volunteer traditions, and a close-knit, suburban-like atmosphere.",
+    "Near South Side": "A rapidly evolving Central community that includes Prairie Avenue history, Chinatown-adjacent sites, museums, parks, and modern high-rises.",
+    "Near West Side": "A diverse Central community spanning the Illinois Medical District, United Center, historic Greektown, and expanding riverfront development.",
+    "New City": "A Southwest Side community home to the Back of the Yards, industrial history, civic organizations, and a strong Mexican and Eastern European legacy.",
+    "North Center": "A polished North Side community known for North Halsted, lane-based parks, top neighborhood schools, and the historic Riverview district.",
+    "North Lawndale": "A West Side community with a rich civil-rights history, industrial heritage, and major institutions including the National Museum of Mexican Art.",
+    "North Park": "A calm Northwest Side community anchored by North Park University, the North Branch, and winding residential streets near Forest Glen.",
+    "Norwood Park": "A Northwest Side community that feels like a village, with historic homes, rail stops, forest preserve edges, and deep local history.",
+    "Oakland": "A small Central community on Lake Michigan's edge, with lakefront homes, neighborhood parks, and strong Bronzeville connections.",
+    "O'Hare": "Chicago's far Northwest airport community, combining international travel, industrial districts, open land, and airport-village history.",
+    "Portage Park": "A Northwest Side community famous for the Six Corners shopping district, Polish heritage, the namesake park, and classic bungalow homes.",
+    "Pullman": "A nationally significant Far Southeast Side planned worker community with preserved row homes, rail history, and the historic Hotel Florence.",
+    "Riverdale": "A Far Southeast Side community along the Calumet and Little Calumet rivers, with natural landscapes and an industrial and residential heritage.",
+    "Rogers Park": "Chicago's diverse far-North lakefront community, known by its beaches, Loyola University, arts venues, and dozens of languages and cultures.",
+    "Roseland": "A historic South Side community with deep roots in Black migration, neighborhood churches, local commerce, and Pullman-adjacent history.",
+    "South Chicago": "A lakefront South Side community shaped by steel, the Illinois Central, ethnic enclaves, the Calumet River, and an active commercial corridor.",
+    "South Deering": "A Far Southeast Side industrial and residential community near Lake Calumet, the river system, and the Calumet's natural preserves.",
+    "South Lawndale": "A vibrant West Side community known as Little Village, with bold murals, family businesses, Mexican-American culture, and historic boulevards.",
+    "South Shore": "A lakeside South Side community featuring the historic South Shore Cultural Center, beaches, stately apartments, and Jazz Age heritage.",
+    "Uptown": "A historic North Side entertainment district with the Aragon Ballroom, Uptown Theatre legacy, lakefront parks, and diverse immigrant communities.",
+    "Washington Heights": "A South Side community with long residential blocks, neighborhood churches, natural public spaces, and a strong legacy of community leadership.",
+    "Washington Park": "A Central South Side community defined by the namesake Olmsted-and-Vaux park, cultural history, and proximity to Midway Plaisance.",
+    "West Elsdon": "A small Southwest Side community with bungalow-lined streets, manufacturing history, and a close relationship with Midway and clearing.",
+    "West Englewood": "A South Side community with deep history, neighborhood organizations, parks, and a growing network of resident-led cultural initiatives.",
+    "West Garfield Park": "A West Side community with historic boulevards, the eastern edge of Garfield Park, and generations of Black Chicago leaders and institutions.",
+    "West Lawn": "A Southwest Side community known for Midway's western edge, dense residential blocks, and strong Mexican-American family and business life.",
+    "West Pullman": "A South Side community with spacious lots, rail and industrial history, wooded parks, and a close-knit network of neighborhood organizations.",
+    "West Ridge": "A famously diverse North Side community along Devon Avenue, with international food, houses of worship, and a broad range of immigrant cultures.",
+    "West Town": "A creative West Side community spanning Wicker Park, Ukrainian Village, and Noble Square, with landmark architecture and a thriving arts scene.",
+    "Woodlawn": "A South Side community with lakefront parks, the University of Chicago border, Midway Plaisance, and a major role in Chicago's Black cultural history.",
+    "Douglas": "A Central South Side community encompassing parts of Bronzeville, the Motor Row district, museums, and a legacy of historic Black enterprise.",
+    "East Side": "A Far Southeast Side community by the Indiana border, with steel and rail heritage, a neighborhood marina, and strong community traditions.",
+    "Clearing": "A Southwest Side community near Midway Airport, where bungalows, industrial corridors, and the Cal-Sag Canal shape the local landscape.",
+    "Dunning": "A Northwest Side community known by the namesake park, bungalow streets, and the area's long history as a civic and institutional hub.",
+    "Loop": "Chicago's downtown, where theater, museums, transit, modern towers, historic landmarks, and the Chicago River converge.",
+    "Englewood": "A South Side community with major railroad history, active neighborhood programs, and resident-led efforts in arts, food, and community renewal.",
+}
+
 os.makedirs("data", exist_ok=True)
 
 records = []
 for number, (name, region) in enumerate(NEIGHBORHOODS, start=1):
-    description = (
-        f"{name} is one of Chicago's 77 officially defined community areas, "
-        "with its own history, local landmarks, and neighborhood character."
-    )
-    query = f"{name.lower().replace(' ', '-')}"
+    description = DESCRIPTIONS[name]
+    query = name.lower().replace(" ", "-")
+    slug = query.replace("'", "")
     image_url = (
-        f"https://loremflickr.com/800/450/chicago,neighborhood,architecture"
+        f"https://loremflickr.com/800/450/chicago,{slug},architecture"
         f"?lock={number}"
     )
 
